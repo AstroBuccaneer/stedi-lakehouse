@@ -1,0 +1,4 @@
+Athena screenshots (query and result visible):
+customer_landing, customer_landing_count, customer_landing_blank_share, accelerometer_landing, accelerometer_landing_count,
+step_trainer_landing, step_trainer_landing_count, customer_trusted, customer_trusted_count, customer_trusted_no_blank,
+accelerometer_trusted_count, step_trainer_trusted_count, customer_curated_count, machine_learning_curated_count
